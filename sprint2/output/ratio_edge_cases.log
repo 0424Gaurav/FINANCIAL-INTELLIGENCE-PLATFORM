@@ -1,0 +1,5 @@
+company_id,year,metric,computed,source,difference,category
+2,2020,ROCE,50.00,12.00,38.00,formula_discrepancy
+2,2021,ROCE,20.00,13.00,7.00,formula_discrepancy
+2,2022,ROCE,21.88,14.00,7.88,formula_discrepancy
+2,2022,ROE,30.00,11.00,19.00,formula_discrepancy

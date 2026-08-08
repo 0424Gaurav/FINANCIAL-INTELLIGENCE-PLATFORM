@@ -1,0 +1,93 @@
+company_id,ticker,company_name,sector,sub_sector,about,peer_group,market_cap_cr,capital_allocation_pattern
+1,CMP001,Information 001 Ltd,Information Technology,Software,Information 001 Ltd is a leading firm in Software within the Information Technology sector.,Retail Growth,314.79,Growth Funded by Debt
+2,CMP002,Financials 002 Ltd,Financials,Banks,Financials 002 Ltd is a leading firm in Banks within the Financials sector.,FMCG Champions,1339.53,Shareholder Returns
+3,CMP003,Consumer 003 Ltd,Consumer Goods,FMCG,Consumer 003 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Auto Manufacturers,594.34,Growth Funded by Debt
+4,CMP004,Energy 004 Ltd,Energy,Oil & Gas,Energy 004 Ltd is a leading firm in Oil & Gas within the Energy sector.,Retail Growth,860.9,Reinvestor
+5,CMP005,Healthcare 005 Ltd,Healthcare,Pharma,Healthcare 005 Ltd is a leading firm in Pharma within the Healthcare sector.,Healthcare Innovators,497.83,Reinvestor
+6,CMP006,Materials 006 Ltd,Materials,Chemicals,Materials 006 Ltd is a leading firm in Chemicals within the Materials sector.,Utility Providers,1231.35,Liquidating Assets
+7,CMP007,Industrials 007 Ltd,Industrials,Engineering,Industrials 007 Ltd is a leading firm in Engineering within the Industrials sector.,Material Makers,993.3,Distress Signal
+8,CMP008,Telecom 008 Ltd,Telecom,Equipment,Telecom 008 Ltd is a leading firm in Equipment within the Telecom sector.,Auto Manufacturers,567.98,Liquidating Assets
+9,CMP009,Utilities 009 Ltd,Utilities,Water,Utilities 009 Ltd is a leading firm in Water within the Utilities sector.,Retail Growth,662.27,Cash Accumulator
+10,CMP010,Automobiles 010 Ltd,Automobiles,Passenger Vehicles,Automobiles 010 Ltd is a leading firm in Passenger Vehicles within the Automobiles sector.,FMCG Champions,1028.72,Distress Signal
+11,CMP011,Retail 011 Ltd,Retail,Brick & Mortar,Retail 011 Ltd is a leading firm in Brick & Mortar within the Retail sector.,Retail Growth,632.18,Cash Accumulator
+12,CMP012,Information 012 Ltd,Information Technology,IT Services,Information 012 Ltd is a leading firm in IT Services within the Information Technology sector.,Material Makers,742.41,Liquidating Assets
+13,CMP013,Financials 013 Ltd,Financials,Banks,Financials 013 Ltd is a leading firm in Banks within the Financials sector.,Auto Manufacturers,1233.9,Mixed
+14,CMP014,Consumer 014 Ltd,Consumer Goods,FMCG,Consumer 014 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Energy Producers,278.08,Shareholder Returns
+15,CMP015,Energy 015 Ltd,Energy,Renewables,Energy 015 Ltd is a leading firm in Renewables within the Energy sector.,IT Leaders,988.29,Shareholder Returns
+16,CMP016,Healthcare 016 Ltd,Healthcare,Healthcare Services,Healthcare 016 Ltd is a leading firm in Healthcare Services within the Healthcare sector.,Healthcare Innovators,885.37,Pre-Revenue
+17,CMP017,Materials 017 Ltd,Materials,Chemicals,Materials 017 Ltd is a leading firm in Chemicals within the Materials sector.,Material Makers,974.54,Shareholder Returns
+18,CMP018,Industrials 018 Ltd,Industrials,Capital Goods,Industrials 018 Ltd is a leading firm in Capital Goods within the Industrials sector.,Telecom Players,801.89,Liquidating Assets
+19,CMP019,Telecom 019 Ltd,Telecom,Equipment,Telecom 019 Ltd is a leading firm in Equipment within the Telecom sector.,Retail Growth,1031.84,Shareholder Returns
+20,CMP020,Utilities 020 Ltd,Utilities,Power Generation,Utilities 020 Ltd is a leading firm in Power Generation within the Utilities sector.,Material Makers,1174.49,Mixed
+21,CMP021,Automobiles 021 Ltd,Automobiles,Passenger Vehicles,Automobiles 021 Ltd is a leading firm in Passenger Vehicles within the Automobiles sector.,Retail Growth,663.76,Shareholder Returns
+22,CMP022,Retail 022 Ltd,Retail,E-Commerce,Retail 022 Ltd is a leading firm in E-Commerce within the Retail sector.,FMCG Champions,1067.24,Liquidating Assets
+23,CMP023,Information 023 Ltd,Information Technology,Software,Information 023 Ltd is a leading firm in Software within the Information Technology sector.,Telecom Players,871.72,Cash Accumulator
+24,CMP024,Financials 024 Ltd,Financials,NBFC,Financials 024 Ltd is a leading firm in NBFC within the Financials sector.,FMCG Champions,1306.05,Distress Signal
+25,CMP025,Consumer 025 Ltd,Consumer Goods,Personal Care,Consumer 025 Ltd is a leading firm in Personal Care within the Consumer Goods sector.,Industrial Builders,787.38,Distress Signal
+26,CMP026,Energy 026 Ltd,Energy,Oil & Gas,Energy 026 Ltd is a leading firm in Oil & Gas within the Energy sector.,Banking & NBFC,788.82,Growth Funded by Debt
+27,CMP027,Healthcare 027 Ltd,Healthcare,Pharma,Healthcare 027 Ltd is a leading firm in Pharma within the Healthcare sector.,Retail Growth,1193.44,Liquidating Assets
+28,CMP028,Materials 028 Ltd,Materials,Chemicals,Materials 028 Ltd is a leading firm in Chemicals within the Materials sector.,FMCG Champions,513.31,Growth Funded by Debt
+29,CMP029,Industrials 029 Ltd,Industrials,Capital Goods,Industrials 029 Ltd is a leading firm in Capital Goods within the Industrials sector.,Auto Manufacturers,801.09,Shareholder Returns
+30,CMP030,Telecom 030 Ltd,Telecom,Telecom Services,Telecom 030 Ltd is a leading firm in Telecom Services within the Telecom sector.,Telecom Players,981.3,Distress Signal
+31,CMP031,Utilities 031 Ltd,Utilities,Water,Utilities 031 Ltd is a leading firm in Water within the Utilities sector.,Retail Growth,1109.86,Cash Accumulator
+32,CMP032,Automobiles 032 Ltd,Automobiles,Auto Components,Automobiles 032 Ltd is a leading firm in Auto Components within the Automobiles sector.,Telecom Players,971.87,Cash Accumulator
+33,CMP033,Retail 033 Ltd,Retail,Brick & Mortar,Retail 033 Ltd is a leading firm in Brick & Mortar within the Retail sector.,FMCG Champions,539.94,Distress Signal
+34,CMP034,Information 034 Ltd,Information Technology,IT Services,Information 034 Ltd is a leading firm in IT Services within the Information Technology sector.,Healthcare Innovators,745.52,Pre-Revenue
+35,CMP035,Financials 035 Ltd,Financials,Banks,Financials 035 Ltd is a leading firm in Banks within the Financials sector.,Industrial Builders,1192.92,Cash Accumulator
+36,CMP036,Consumer 036 Ltd,Consumer Goods,FMCG,Consumer 036 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Telecom Players,1099.32,Mixed
+37,CMP037,Energy 037 Ltd,Energy,Renewables,Energy 037 Ltd is a leading firm in Renewables within the Energy sector.,Auto Manufacturers,449.91,Pre-Revenue
+38,CMP038,Healthcare 038 Ltd,Healthcare,Healthcare Services,Healthcare 038 Ltd is a leading firm in Healthcare Services within the Healthcare sector.,Retail Growth,720.24,Growth Funded by Debt
+39,CMP039,Materials 039 Ltd,Materials,Metals,Materials 039 Ltd is a leading firm in Metals within the Materials sector.,Auto Manufacturers,768.11,Liquidating Assets
+40,CMP040,Industrials 040 Ltd,Industrials,Engineering,Industrials 040 Ltd is a leading firm in Engineering within the Industrials sector.,Healthcare Innovators,1065.33,Shareholder Returns
+41,CMP041,Telecom 041 Ltd,Telecom,Equipment,Telecom 041 Ltd is a leading firm in Equipment within the Telecom sector.,Banking & NBFC,611.95,Reinvestor
+42,CMP042,Utilities 042 Ltd,Utilities,Water,Utilities 042 Ltd is a leading firm in Water within the Utilities sector.,Industrial Builders,913.04,Liquidating Assets
+43,CMP043,Automobiles 043 Ltd,Automobiles,Auto Components,Automobiles 043 Ltd is a leading firm in Auto Components within the Automobiles sector.,Healthcare Innovators,326.18,Reinvestor
+44,CMP044,Retail 044 Ltd,Retail,Brick & Mortar,Retail 044 Ltd is a leading firm in Brick & Mortar within the Retail sector.,FMCG Champions,450.48,Liquidating Assets
+45,CMP045,Information 045 Ltd,Information Technology,Software,Information 045 Ltd is a leading firm in Software within the Information Technology sector.,Retail Growth,742.03,Mixed
+46,CMP046,Financials 046 Ltd,Financials,Banks,Financials 046 Ltd is a leading firm in Banks within the Financials sector.,Auto Manufacturers,515.88,Reinvestor
+47,CMP047,Consumer 047 Ltd,Consumer Goods,FMCG,Consumer 047 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Material Makers,289.87,Mixed
+48,CMP048,Energy 048 Ltd,Energy,Oil & Gas,Energy 048 Ltd is a leading firm in Oil & Gas within the Energy sector.,Banking & NBFC,583.2,Pre-Revenue
+49,CMP049,Healthcare 049 Ltd,Healthcare,Pharma,Healthcare 049 Ltd is a leading firm in Pharma within the Healthcare sector.,Banking & NBFC,1246.32,Shareholder Returns
+50,CMP050,Materials 050 Ltd,Materials,Metals,Materials 050 Ltd is a leading firm in Metals within the Materials sector.,Utility Providers,296.11,Growth Funded by Debt
+51,CMP051,Industrials 051 Ltd,Industrials,Capital Goods,Industrials 051 Ltd is a leading firm in Capital Goods within the Industrials sector.,Telecom Players,1110.67,Distress Signal
+52,CMP052,Telecom 052 Ltd,Telecom,Equipment,Telecom 052 Ltd is a leading firm in Equipment within the Telecom sector.,IT Leaders,1326.74,Pre-Revenue
+53,CMP053,Utilities 053 Ltd,Utilities,Water,Utilities 053 Ltd is a leading firm in Water within the Utilities sector.,Banking & NBFC,1004.0,Growth Funded by Debt
+54,CMP054,Automobiles 054 Ltd,Automobiles,Passenger Vehicles,Automobiles 054 Ltd is a leading firm in Passenger Vehicles within the Automobiles sector.,Healthcare Innovators,864.22,Reinvestor
+55,CMP055,Retail 055 Ltd,Retail,Brick & Mortar,Retail 055 Ltd is a leading firm in Brick & Mortar within the Retail sector.,FMCG Champions,1162.8,Distress Signal
+56,CMP056,Information 056 Ltd,Information Technology,IT Services,Information 056 Ltd is a leading firm in IT Services within the Information Technology sector.,FMCG Champions,1235.23,Pre-Revenue
+57,CMP057,Financials 057 Ltd,Financials,Banks,Financials 057 Ltd is a leading firm in Banks within the Financials sector.,Healthcare Innovators,704.13,Shareholder Returns
+58,CMP058,Consumer 058 Ltd,Consumer Goods,FMCG,Consumer 058 Ltd is a leading firm in FMCG within the Consumer Goods sector.,FMCG Champions,401.11,Cash Accumulator
+59,CMP059,Energy 059 Ltd,Energy,Oil & Gas,Energy 059 Ltd is a leading firm in Oil & Gas within the Energy sector.,Healthcare Innovators,998.32,Distress Signal
+60,CMP060,Healthcare 060 Ltd,Healthcare,Healthcare Services,Healthcare 060 Ltd is a leading firm in Healthcare Services within the Healthcare sector.,FMCG Champions,250.88,Growth Funded by Debt
+61,CMP061,Materials 061 Ltd,Materials,Chemicals,Materials 061 Ltd is a leading firm in Chemicals within the Materials sector.,Retail Growth,393.73,Mixed
+62,CMP062,Industrials 062 Ltd,Industrials,Engineering,Industrials 062 Ltd is a leading firm in Engineering within the Industrials sector.,Auto Manufacturers,185.97,Liquidating Assets
+63,CMP063,Telecom 063 Ltd,Telecom,Telecom Services,Telecom 063 Ltd is a leading firm in Telecom Services within the Telecom sector.,IT Leaders,890.51,Shareholder Returns
+64,CMP064,Utilities 064 Ltd,Utilities,Power Generation,Utilities 064 Ltd is a leading firm in Power Generation within the Utilities sector.,Healthcare Innovators,531.09,Mixed
+65,CMP065,Automobiles 065 Ltd,Automobiles,Passenger Vehicles,Automobiles 065 Ltd is a leading firm in Passenger Vehicles within the Automobiles sector.,Healthcare Innovators,1171.63,Shareholder Returns
+66,CMP066,Retail 066 Ltd,Retail,Brick & Mortar,Retail 066 Ltd is a leading firm in Brick & Mortar within the Retail sector.,Auto Manufacturers,1348.11,Growth Funded by Debt
+67,CMP067,Information 067 Ltd,Information Technology,Software,Information 067 Ltd is a leading firm in Software within the Information Technology sector.,IT Leaders,412.16,Reinvestor
+68,CMP068,Financials 068 Ltd,Financials,NBFC,Financials 068 Ltd is a leading firm in NBFC within the Financials sector.,Auto Manufacturers,376.53,Mixed
+69,CMP069,Consumer 069 Ltd,Consumer Goods,Personal Care,Consumer 069 Ltd is a leading firm in Personal Care within the Consumer Goods sector.,IT Leaders,559.1,Mixed
+70,CMP070,Energy 070 Ltd,Energy,Oil & Gas,Energy 070 Ltd is a leading firm in Oil & Gas within the Energy sector.,Auto Manufacturers,1215.02,Liquidating Assets
+71,CMP071,Healthcare 071 Ltd,Healthcare,Healthcare Services,Healthcare 071 Ltd is a leading firm in Healthcare Services within the Healthcare sector.,Utility Providers,828.95,Growth Funded by Debt
+72,CMP072,Materials 072 Ltd,Materials,Metals,Materials 072 Ltd is a leading firm in Metals within the Materials sector.,Auto Manufacturers,435.91,Cash Accumulator
+73,CMP073,Industrials 073 Ltd,Industrials,Capital Goods,Industrials 073 Ltd is a leading firm in Capital Goods within the Industrials sector.,Industrial Builders,1194.61,Growth Funded by Debt
+74,CMP074,Telecom 074 Ltd,Telecom,Telecom Services,Telecom 074 Ltd is a leading firm in Telecom Services within the Telecom sector.,Retail Growth,969.28,Mixed
+75,CMP075,Utilities 075 Ltd,Utilities,Water,Utilities 075 Ltd is a leading firm in Water within the Utilities sector.,Utility Providers,1337.34,Cash Accumulator
+76,CMP076,Automobiles 076 Ltd,Automobiles,Auto Components,Automobiles 076 Ltd is a leading firm in Auto Components within the Automobiles sector.,Utility Providers,930.56,Distress Signal
+77,CMP077,Retail 077 Ltd,Retail,Brick & Mortar,Retail 077 Ltd is a leading firm in Brick & Mortar within the Retail sector.,Energy Producers,601.24,Pre-Revenue
+78,CMP078,Information 078 Ltd,Information Technology,IT Services,Information 078 Ltd is a leading firm in IT Services within the Information Technology sector.,Retail Growth,275.94,Distress Signal
+79,CMP079,Financials 079 Ltd,Financials,NBFC,Financials 079 Ltd is a leading firm in NBFC within the Financials sector.,Energy Producers,892.35,Reinvestor
+80,CMP080,Consumer 080 Ltd,Consumer Goods,FMCG,Consumer 080 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Banking & NBFC,1279.18,Cash Accumulator
+81,CMP081,Energy 081 Ltd,Energy,Oil & Gas,Energy 081 Ltd is a leading firm in Oil & Gas within the Energy sector.,IT Leaders,1198.84,Reinvestor
+82,CMP082,Healthcare 082 Ltd,Healthcare,Pharma,Healthcare 082 Ltd is a leading firm in Pharma within the Healthcare sector.,Banking & NBFC,443.24,Pre-Revenue
+83,CMP083,Materials 083 Ltd,Materials,Metals,Materials 083 Ltd is a leading firm in Metals within the Materials sector.,Auto Manufacturers,410.5,Pre-Revenue
+84,CMP084,Industrials 084 Ltd,Industrials,Capital Goods,Industrials 084 Ltd is a leading firm in Capital Goods within the Industrials sector.,Healthcare Innovators,200.75,Cash Accumulator
+85,CMP085,Telecom 085 Ltd,Telecom,Equipment,Telecom 085 Ltd is a leading firm in Equipment within the Telecom sector.,Energy Producers,607.23,Pre-Revenue
+86,CMP086,Utilities 086 Ltd,Utilities,Water,Utilities 086 Ltd is a leading firm in Water within the Utilities sector.,Material Makers,1026.1,Distress Signal
+87,CMP087,Automobiles 087 Ltd,Automobiles,Auto Components,Automobiles 087 Ltd is a leading firm in Auto Components within the Automobiles sector.,Healthcare Innovators,290.38,Mixed
+88,CMP088,Retail 088 Ltd,Retail,E-Commerce,Retail 088 Ltd is a leading firm in E-Commerce within the Retail sector.,Material Makers,1239.26,Mixed
+89,CMP089,Information 089 Ltd,Information Technology,Software,Information 089 Ltd is a leading firm in Software within the Information Technology sector.,Industrial Builders,385.15,Pre-Revenue
+90,CMP090,Financials 090 Ltd,Financials,NBFC,Financials 090 Ltd is a leading firm in NBFC within the Financials sector.,Banking & NBFC,511.78,Growth Funded by Debt
+91,CMP091,Consumer 091 Ltd,Consumer Goods,FMCG,Consumer 091 Ltd is a leading firm in FMCG within the Consumer Goods sector.,Industrial Builders,189.38,Mixed
+92,CMP092,Energy 092 Ltd,Energy,Oil & Gas,Energy 092 Ltd is a leading firm in Oil & Gas within the Energy sector.,Banking & NBFC,1079.25,Growth Funded by Debt

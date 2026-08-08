@@ -1,0 +1,7 @@
+company_id,year,net_profit,sales,operating_profit,opm_percentage,equity_capital,reserves,borrowings,total_assets,other_income,interest,investments,operating_activity,investing_activity,cash_from_operations,cash_from_investing,cash_from_financing,revenue,pat,eps,book_value_per_share,dividend_payout_ratio_pct,total_debt,broad_sector,ebit,roce_percentage,roe_percentage
+1,2020,100,1000,150,15,500,200,100,2000,10,5,50,120,-40,120,-30,10,1000,100,2,25,30,80,Industrial,180,14,15
+1,2021,120,1100,160,14.5,520,220,110,2100,12,8,60,140,-50,140,-35,15,1100,120,2.2,27,28,90,Industrial,190,15,16
+1,2022,140,1200,170,14,540,230,120,2200,14,10,70,160,-60,160,-40,20,1200,140,2.4,28,25,100,Industrial,200,18,18
+2,2020,-20,500,-10,0,-100,50,20,600,0,0,0,-50,-10,-20,-20,-5,500,-20,-0.5,150,50,10,Financials,-15,12,5
+2,2021,10,520,20,3.8,60,25,40,650,5,2,15,-10,-20,-10,-25,5,520,10,0.2,145,60,12,Financials,25,13,8
+2,2022,30,540,40,7,70,30,60,700,8,3,20,-5,-25,-5,-30,15,540,30,0.4,140,70,15,Financials,35,14,11

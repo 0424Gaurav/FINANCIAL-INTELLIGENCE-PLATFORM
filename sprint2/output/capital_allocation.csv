@@ -1,0 +1,7 @@
+company_id,year,cfo_sign,cfi_sign,cff_sign,pattern_label
+1,2020,+,-,+,Mixed
+1,2021,+,-,+,Mixed
+1,2022,+,-,+,Mixed
+2,2020,-,-,-,Pre-Revenue
+2,2021,-,-,+,Growth Funded by Debt
+2,2022,-,-,+,Growth Funded by Debt
