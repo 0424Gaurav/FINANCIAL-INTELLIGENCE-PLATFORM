@@ -8,7 +8,7 @@ This sprint implements a Streamlit dashboard with eight screens and a valuation 
 1. Open a terminal in `e:/bluestocks2/project2/sprint4`
 2. Install dependencies:
    ```powershell
-   e:/bluestocks2/.venv/Scripts/python.exe -m pip install streamlit pandas openpyxl
+   e:/bluestocks2/.venv/Scripts/python.exe -m pip install -r requirements.txt
    ```
 3. Generate demo data:
    ```powershell
