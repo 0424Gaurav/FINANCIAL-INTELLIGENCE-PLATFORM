@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+1,3,Defensive Dividend Payers,0.7411043317238115
+2,2,Distressed or Turnaround,1.0397184158670898
+3,2,Distressed or Turnaround,1.7942592174650593
+4,1,Value Cyclicals,1.015815523466264
+5,4,Emerging Growth,2.0574000017640475
+6,3,Defensive Dividend Payers,1.5165739700052299
+7,4,Emerging Growth,1.0196219732354532
+8,2,Distressed or Turnaround,0.6790600890823252
+9,2,Distressed or Turnaround,1.8542096087080377
+10,2,Distressed or Turnaround,2.00136810032417
+11,3,Defensive Dividend Payers,1.2315473509160266
+12,3,Defensive Dividend Payers,1.8447471082942017
+13,4,Emerging Growth,1.5796989612036387
+14,1,Value Cyclicals,1.635606167660102
+15,3,Defensive Dividend Payers,1.2658736170705494
+16,1,Value Cyclicals,1.3602235494197383
+17,4,Emerging Growth,2.5387034956194845
+18,3,Defensive Dividend Payers,1.895653467953604
+19,1,Value Cyclicals,1.426287709850982
+20,4,Emerging Growth,1.394762825997538
+21,3,Defensive Dividend Payers,1.196129148603641
+22,0,High-Quality Compounders,2.89221628679427
+23,3,Defensive Dividend Payers,1.158532461149458
+24,4,Emerging Growth,1.6007095875628656
+25,4,Emerging Growth,1.2622928990488294
+26,4,Emerging Growth,1.6217160830786186
+27,2,Distressed or Turnaround,1.7729457627345424
+28,1,Value Cyclicals,1.3754666689130104
+29,1,Value Cyclicals,2.0781342463890224
+30,3,Defensive Dividend Payers,1.0616373247844777
+31,3,Defensive Dividend Payers,2.5250313949504273
+32,2,Distressed or Turnaround,2.123911345923653
+33,2,Distressed or Turnaround,2.093711049793272
+34,0,High-Quality Compounders,1.2059374851143743
+35,1,Value Cyclicals,1.0398311191130631
+36,1,Value Cyclicals,1.5367544523706722
+37,0,High-Quality Compounders,2.996292145219869
+38,1,Value Cyclicals,1.1949603597543446
+39,4,Emerging Growth,1.7230652521652339
+40,3,Defensive Dividend Payers,2.083898574459487
+41,3,Defensive Dividend Payers,2.1862955843691494
+42,4,Emerging Growth,1.3055454167048148
+43,3,Defensive Dividend Payers,1.177058855695748
+44,3,Defensive Dividend Payers,1.5001268440013642
+45,3,Defensive Dividend Payers,1.5144187910812341
+46,1,Value Cyclicals,1.958760445682631
+47,4,Emerging Growth,0.7996133127427392
+48,0,High-Quality Compounders,1.8193021340359963
+49,2,Distressed or Turnaround,2.3157449901385467
+50,0,High-Quality Compounders,0.9950004695557716
+51,4,Emerging Growth,1.3455802532775467
+52,1,Value Cyclicals,1.4141906861851872
+53,1,Value Cyclicals,1.358596696310187
+54,1,Value Cyclicals,1.50700392029661
+55,3,Defensive Dividend Payers,1.2196948123139402
+56,4,Emerging Growth,1.942267163654541
+57,3,Defensive Dividend Payers,1.4031489090092533
+58,3,Defensive Dividend Payers,1.2917363736456888
+59,3,Defensive Dividend Payers,1.2551453058389843
+60,3,Defensive Dividend Payers,1.5155759264778925
+61,1,Value Cyclicals,1.5486747337591564
+62,1,Value Cyclicals,1.6418560087204346
+63,3,Defensive Dividend Payers,1.5745749419170676
+64,3,Defensive Dividend Payers,1.6224104703713043
+65,1,Value Cyclicals,1.3351963863688012
+66,1,Value Cyclicals,0.6933594255442221
+67,2,Distressed or Turnaround,1.4966788148786312
+68,0,High-Quality Compounders,1.2566110293723571
+69,2,Distressed or Turnaround,1.4134901055967888
+70,3,Defensive Dividend Payers,1.4123561231119999
+71,1,Value Cyclicals,0.8553063760590447
+72,4,Emerging Growth,2.7838889369549444
+73,1,Value Cyclicals,1.2080437465475529
+74,1,Value Cyclicals,0.29551111987211254
+75,2,Distressed or Turnaround,2.2090847735897765
+76,3,Defensive Dividend Payers,1.6141840321219934
+77,3,Defensive Dividend Payers,1.428547926436526
+78,4,Emerging Growth,1.932054284593958
+79,3,Defensive Dividend Payers,1.216468075423175
+80,1,Value Cyclicals,1.2043845096834978
+81,2,Distressed or Turnaround,1.3989395842796053
+82,2,Distressed or Turnaround,1.9523435978508907
+83,2,Distressed or Turnaround,1.1033745266909947
+84,2,Distressed or Turnaround,0.9138545655210751
+85,3,Defensive Dividend Payers,1.4187784491265454
+86,3,Defensive Dividend Payers,1.8989921908788192
+87,2,Distressed or Turnaround,1.378073130212487
+88,3,Defensive Dividend Payers,1.8538387029964292
+89,4,Emerging Growth,1.9835205168416286
+90,2,Distressed or Turnaround,0.9842143853377148
+91,2,Distressed or Turnaround,1.274864184799916
+92,2,Distressed or Turnaround,1.4349550317333057

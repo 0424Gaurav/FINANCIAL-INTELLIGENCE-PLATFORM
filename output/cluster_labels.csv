@@ -1,0 +1,93 @@
+company_id,cluster_id,cluster_name,distance_from_centroid
+10,4,Defensive / Low-Leverage,1.9501991082832548
+21,0,High-Quality Compounders,0.9225728116641764
+32,2,Distressed or Turnaround,2.0394380858242065
+43,3,Value Cyclicals,1.0820411063937143
+54,4,Defensive / Low-Leverage,1.2553410381384968
+65,3,Value Cyclicals,1.432059453389574
+76,0,High-Quality Compounders,1.483861591891165
+87,2,Distressed or Turnaround,1.0422461677055954
+3,3,Value Cyclicals,1.9249261094731664
+14,1,Emerging Growth,1.8479818514442277
+25,0,High-Quality Compounders,1.554356863281477
+36,3,Value Cyclicals,1.6782405311269368
+47,4,Defensive / Low-Leverage,0.5977432022188126
+58,0,High-Quality Compounders,1.3690257456093442
+69,3,Value Cyclicals,1.3897742445861054
+80,1,Emerging Growth,0.5399498727001711
+91,3,Value Cyclicals,1.3672954178667316
+4,3,Value Cyclicals,1.3955763392590403
+15,2,Distressed or Turnaround,0.9682643384958683
+26,0,High-Quality Compounders,1.6271933896620137
+37,2,Distressed or Turnaround,3.266072890516059
+48,1,Emerging Growth,3.140651097238342
+59,3,Value Cyclicals,1.5634279502371182
+70,0,High-Quality Compounders,1.0376178878495952
+81,3,Value Cyclicals,1.1082437821986977
+92,3,Value Cyclicals,1.2824515402859962
+2,3,Value Cyclicals,1.586803006164803
+13,4,Defensive / Low-Leverage,1.9663213672216824
+24,4,Defensive / Low-Leverage,0.9365654956922612
+35,1,Emerging Growth,1.2122725957498992
+46,3,Value Cyclicals,2.068831637125363
+57,2,Distressed or Turnaround,1.0850739625360637
+68,1,Emerging Growth,1.6656451268224304
+79,0,High-Quality Compounders,0.3861918945213518
+90,3,Value Cyclicals,0.9450656646860324
+5,4,Defensive / Low-Leverage,2.4214989433779417
+16,1,Emerging Growth,1.48972009114879
+27,4,Defensive / Low-Leverage,1.7648734049231471
+38,1,Emerging Growth,0.5725777732285229
+49,3,Value Cyclicals,2.0495562113912773
+60,0,High-Quality Compounders,1.9443974221193083
+71,3,Value Cyclicals,1.3772041526586054
+82,2,Distressed or Turnaround,1.70894898592162
+7,4,Defensive / Low-Leverage,1.1967761094206557
+18,0,High-Quality Compounders,1.6725557094389385
+29,3,Value Cyclicals,1.7462301929144903
+40,2,Distressed or Turnaround,1.5480446387530034
+51,0,High-Quality Compounders,1.7243012384017675
+62,1,Emerging Growth,1.8840689845179623
+73,3,Value Cyclicals,1.7731480418626409
+84,3,Value Cyclicals,1.2325083956940135
+1,0,High-Quality Compounders,1.3864542231743078
+12,2,Distressed or Turnaround,1.88694351575776
+23,0,High-Quality Compounders,0.6419539760080523
+34,1,Emerging Growth,1.53305072357857
+45,2,Distressed or Turnaround,1.0319863351621537
+56,0,High-Quality Compounders,1.2360357838099998
+67,2,Distressed or Turnaround,1.132568391566755
+78,0,High-Quality Compounders,1.5031004416804663
+89,2,Distressed or Turnaround,1.849568376954424
+6,0,High-Quality Compounders,1.1607337223564669
+17,4,Defensive / Low-Leverage,2.450110680247282
+28,1,Emerging Growth,1.9577603756118176
+39,4,Defensive / Low-Leverage,2.1126987702429862
+50,1,Emerging Growth,1.4252458309929696
+61,3,Value Cyclicals,1.6975872676882806
+72,4,Defensive / Low-Leverage,2.70069847900969
+83,3,Value Cyclicals,1.1977516461463182
+11,0,High-Quality Compounders,0.9372806587253452
+22,1,Emerging Growth,2.2901431470621487
+33,2,Distressed or Turnaround,2.2957921522499016
+44,0,High-Quality Compounders,1.0485983574406763
+55,0,High-Quality Compounders,1.0366066792913746
+66,1,Emerging Growth,1.2833221515031006
+77,2,Distressed or Turnaround,1.8008487796468464
+88,2,Distressed or Turnaround,1.531453625282478
+8,3,Value Cyclicals,1.314582901150436
+19,3,Value Cyclicals,1.1310853759239374
+30,0,High-Quality Compounders,1.233388147396408
+41,3,Value Cyclicals,2.21740060371165
+52,3,Value Cyclicals,1.1575998255901017
+63,2,Distressed or Turnaround,1.3757434431057782
+74,1,Emerging Growth,0.7809926847325954
+85,2,Distressed or Turnaround,0.956145189098908
+9,4,Defensive / Low-Leverage,1.3785323605580242
+20,4,Defensive / Low-Leverage,1.338251269940363
+31,2,Distressed or Turnaround,2.0453824196402666
+42,4,Defensive / Low-Leverage,1.0561963834421866
+53,1,Emerging Growth,0.782119158886557
+64,0,High-Quality Compounders,1.5567106118127578
+75,1,Emerging Growth,2.401332053698206
+86,2,Distressed or Turnaround,1.4732910950077274
